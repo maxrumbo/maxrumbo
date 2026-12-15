@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-  <img src="https://www.gambaranimasi.org/data/media/41/animasi-bergerak-kilat-dan-petir-0002.gif" alt="Animasi Kilat dan Petir" width="1200" />
-</p>
-
-<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=FFFFFF&height=4" width="100%" alt="Divider" />
 </p>
 
