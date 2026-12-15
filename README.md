@@ -3,7 +3,11 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=FFFFFF&height=4" width="100%" alt="Divider" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=FFFFFF&height=1" width="100%" alt="Divider" />
+</p>
+
+<p align="center">
+  <img src="https://github.com/maxrumbo/maxrumbo/blob/output/github-snake-dark.svg" alt="GitHub Contribution Snake" />
 </p>
 
 <p align="center">
@@ -12,10 +16,6 @@
   <a href="https://stackoverflow.com/users/27343136" target="_blank"><img src="https://skillicons.dev/icons?i=stackoverflow" height="40" alt="StackOverflow" /></a>&nbsp;&nbsp;
   <a href="https://codepen.io/maxrumbo" target="_blank"><img src="https://skillicons.dev/icons?i=codepen" height="40" alt="CodePen" /></a>&nbsp;&nbsp;
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=maxrumbo06@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email" /></a>
-</p>
-
-<p align="center">
-  <img src="https://github.com/maxrumbo/maxrumbo/blob/output/github-snake-dark.svg" alt="GitHub Contribution Snake" />
 </p>
 
 <br/>
