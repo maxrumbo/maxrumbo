@@ -11,11 +11,13 @@
 </p>
 
 <p align="center">
+  <img src="https://github.com/maxrumbo/maxrumbo/blob/main/gemini-svg.svg?raw=true" width="100%" alt="Reach Me Out" />
+</p>
+
+<p align="center">
   <a href="https://instagram.com/maxwellrumbo_" target="_blank"><img src="https://skillicons.dev/icons?i=instagram" height="40" alt="Instagram" /></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/maxrumbo/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;
   <a href="https://stackoverflow.com/users/27343136" target="_blank"><img src="https://skillicons.dev/icons?i=stackoverflow" height="40" alt="StackOverflow" /></a>&nbsp;&nbsp;
   <a href="https://codepen.io/maxrumbo" target="_blank"><img src="https://skillicons.dev/icons?i=codepen" height="40" alt="CodePen" /></a>&nbsp;&nbsp;
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=maxrumbo06@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email" /></a>
 </p>
-
-<br/>
